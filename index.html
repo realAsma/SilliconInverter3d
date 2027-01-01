@@ -435,7 +435,7 @@ aside button{height:clamp(22px,3.65vh,37px)}
 <footer><div id="track"><input aria-label="Build time" type="range" min="0" step=".001" value="0"></div>
 <div id="controls" class="row"><button id="play"></button><button id="restart" title="Replay from start" aria-label="Replay from start"></button><button id="prev" title="Previous caption" aria-label="Previous caption"></button><button id="next" title="Next caption" aria-label="Next caption"></button><span id="time" class="mono"></span><div class="sp"></div><button id="mute" title="Mute narration" aria-label="Narration" aria-pressed="true" class="on"></button><button id="repeat" title="Replay this step" aria-label="Replay this step"></button><select aria-label="Speed"><option>0.5×</option><option selected>1×</option><option>1.5×</option><option>2×</option></select><button id="labels" class="on" aria-label="Toggle labels"></button><button id="full" aria-label="Fullscreen"></button></div></footer>
 </main>
-<dialog><button>Close</button><h2 id="detailTitle">About this build</h2><p id="detail"></p><h3>Reading the two cuts</h3><p>The blue line crosses the NMOS and the pink line crosses the PMOS. Read each diagram from left to right, following the arrow on the layout. Both lines cross the same gate. The gap between the diagrams marks two distinct cuts through the same silicon wafer. Trace cuts sweeps a marker through both views. Select 3D or Top to see where they come from.</p><h3>About this build</h3><p>IN connects the two gates. OUT connects the two drains. Both signal pins are landing areas on local interconnect. The final routing example adds contacts and Metal 1 wires over these pins.</p><p>The SKY130A high-density library supplies the 1.38 × 2.72 µm inv_1 cell. Device and wiring masks come from GDS. The LEF defines the signal pins and Metal 1 rails. VDD supplies power and GND is ground. The well connections VPB and VNB are body terminals, omitted from the four main labels.</p><p>Layer IDs and conductor heights follow sky130.xs. The wafer window widens to include rail overhangs.</p><p>A deposited oxide mask covers both device sites before the first photoresist coat. This temporary film is separate from the later trench isolation and gate oxide. The well opening follows the n-well mask. In this illustration, thick photoresist protects the NMOS side during the well implant. The resist is stripped after implantation. This sequence is illustrative, not a verified SKY130 fabrication recipe. The STI label marks shallow trench isolation between active areas. The two side views show its edges. The local sky130.xs model uses 300 nm trench depth, 4 nm gate oxide and 180 nm polysilicon. Vertical dimensions are enlarged independently. Spacers and lightly doped extensions are omitted. The oxide mask, dopant distribution, and isolation sequence are schematic. Both gates are patterned together. The gate sequence illustrates a simplified positive-resist process. Insulating glass fills the space around each conductor. A translucent view reveals buried wiring. Select Solid to see the surface or Hidden to inspect connections. The cross-section below always shows the insulation. The final oxide ends at the nominal base of Metal 2, outside this cell. The local SKY130A cross-section uses shallow trench isolation and glass dielectrics. Resist shapes and film thicknesses are illustrative. The mask and incoming light are schematic. The diagrams show separate cuts through the same p-type substrate. The NMOS cut is at y = 0.74 µm and the PMOS cut at y = 2.34 µm. The n-well sits inside that substrate. These aligned sections illustrate the device structure with enlarged depths. The Metal 1 rails lie outside both cuts. Pink photoresist protects the surface during etching. Moving lines indicate incoming dopants. At 1× speed, the narrated replay lasts 1 minute and 52 seconds. Select a process step to play just that step. Replay step repeats it. Implant depths and well profiles are schematic. The pin highlights mark buried metal and local wiring, with the surrounding dielectric made transparent for inspection. The library cell ends at the local pins and power rails. The added signal routes, I/O circuit, pad and bump illustrate a possible chip-level connection. These are schematic and change scale.</p><p>Space plays or pauses. Arrow keys move between individual captions. Drag to orbit, pinch or scroll to zoom, and Shift-drag to pan.</p></dialog>
+<dialog><button>Close</button><h2 id="detailTitle">About this build</h2><p id="detail"></p><h3>Reading the two cuts</h3><p>The blue line crosses the NMOS and the pink line crosses the PMOS. Read each diagram from left to right, following the arrow on the layout. Both lines cross the same gate. The gap between the diagrams marks two distinct cuts through the same silicon wafer. Trace cuts sweeps a marker through both views. Select 3D or Top to see where they come from.</p><h3>About this build</h3><p>IN connects the two gates. OUT connects the two drains. Both signal pins are landing areas on local interconnect. Copper-colored plugs and gold wiring stand out against blue insulating glass. The colors identify layers and do not specify the metals used. The final routing example adds contacts and Metal 1 wires over these pins.</p><p>The SKY130A high-density library supplies the 1.38 × 2.72 µm inv_1 cell. Device and wiring masks come from GDS. The LEF defines the signal pins and Metal 1 rails. VDD supplies power and GND is ground. The well connections VPB and VNB are body terminals, omitted from the four main labels.</p><p>Layer IDs and conductor heights follow sky130.xs. The wafer window widens to include rail overhangs.</p><p>A deposited oxide mask covers both device sites before the first photoresist coat. This temporary film is separate from the later trench isolation and gate oxide. The well opening follows the n-well mask. In this illustration, thick photoresist protects the NMOS side during the well implant. The resist is stripped after implantation. This sequence is illustrative, not a verified SKY130 fabrication recipe. The STI label marks shallow trench isolation between active areas. The two side views show its edges. The local sky130.xs model uses 300 nm trench depth, 4 nm gate oxide and 180 nm polysilicon. Vertical dimensions are enlarged independently. Spacers and lightly doped extensions are omitted. The oxide mask, dopant distribution, and isolation sequence are schematic. Both gates are patterned together. The gate sequence illustrates a simplified positive-resist process. Insulating glass fills the space around each conductor. A translucent view reveals buried wiring. Select Solid to see the surface or Hidden to inspect connections. The cross-section below always shows the insulation. The final oxide ends at the nominal base of Metal 2, outside this cell. The local SKY130A cross-section uses shallow trench isolation and glass dielectrics. Resist shapes and film thicknesses are illustrative. The mask and incoming light are schematic. The diagrams show separate cuts through the same p-type substrate. The NMOS cut is at y = 0.74 µm and the PMOS cut at y = 2.34 µm. The n-well sits inside that substrate. These aligned sections illustrate the device structure with enlarged depths. The Metal 1 rails lie outside both cuts. Pink photoresist protects the surface during etching. Moving lines indicate incoming dopants. At 1× speed, the narrated replay lasts 1 minute and 52 seconds. Select a process step to play just that step. Replay step repeats it. Implant depths and well profiles are schematic. The pin highlights mark buried metal and local wiring, with the surrounding dielectric made transparent for inspection. The library cell ends at the local pins and power rails. The added signal routes, I/O circuit, pad and bump illustrate a possible chip-level connection. These are schematic and change scale.</p><p>Space plays or pauses. Arrow keys move between individual captions. Drag to orbit, pinch or scroll to zoom, and Shift-drag to pan.</p></dialog>
 <script>/*The MIT License
 
 Copyright © 2010-2023 three.js authors
@@ -475,6 +475,8 @@ renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
 const sun=new T.DirectionalLight(0xfff4e6,2.35);sun.position.set(-7,15,6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.00012;sun.shadow.normalBias=.003;
 scene.add(sun,new T.HemisphereLight(0xe6f3ff,0x788bb0,1.65));
 const rim=new T.DirectionalLight(0xaedcff,1.4);rim.position.set(4,4,-6);scene.add(rim);
+// Diagram colors distinguish conductor roles, independent of physical composition.
+const plug='#d65422',wire='#ffce39',metal='#ed8325';
 const steps=[
 ['Silicon','#6784ae','The silicon wafer supports both transistors.'],
 ['PMOS cut','#6784ae','The PMOS sits on the right. The marker tracks the same position in its cross-section.'],
@@ -495,11 +497,11 @@ const steps=[
 ['PMOS implant','#ef789c','The p+ regions form on either side of the gate in the n-well.'],
 ['NMOS implant','#ef789c','The NMOS uses n+ source and drain regions in p-type silicon.'],
 ['Glass','#91b9db','Glass fills the gaps around the gate. Its surface is leveled before the contact holes are etched.'],
-['Contacts','#cedcf2','Eleven plugs reach the gate and the source and drain regions through the insulator.'],
+['Contacts',plug,'Eleven plugs reach the gate and the source and drain regions through the insulator.'],
 ['IN pin','#82ffe6','A local contact joins the shared polysilicon gate to IN.'],
 ['OUT pin','#ffcf90','The output wire joins the two drain regions.'],
-['Power rails','#5fa9ff','VDD and GND run on Metal 1.'],
-['Pin access','#cedcf2','Example contacts through the oxide connect IN and OUT to Metal 1.'],
+['Power rails',metal,'VDD and GND run on Metal 1.'],
+['Pin access',plug,'Example contacts through the oxide connect IN and OUT to Metal 1.'],
 ['Chip routing','#ffcf90','IN and OUT run separately to the chip edge. Here we follow OUT to its pad.'],
 ['Top pad','#f0bd72','Vias carry the connection through successive metal layers to the top pad.'],
 ['Solder bump','#c2d5e7','A metal finish joins the exposed pad to the solder bump.'],
@@ -536,7 +538,7 @@ function subtract([a,b,c,d],[e,f,h,i]){
 }
 const minus=(rs,holes)=>holes.reduce((pieces,h)=>pieces.flatMap(r=>subtract(r,h)),rs);
 const ramp=(u,a,b)=>ease((u-a)/(b-a));
-const oxide='#94b8cd',resist='#f581c1',thin='#a4f3ff',poly='#ffab4e',glass='#7b95b9',nitride='#afca69',wire='#4cdaca';
+const oxide='#94b8cd',resist='#f581c1',thin='#a4f3ff',poly='#ffab4e',glass='#7b95b9',nitride='#afca69';
 let fillMode=0;
 const slab=box(0,field,-.47,.47,'#354c66');
 function film(rects,y,h,color,a,b,end=Infinity,off=Infinity,kind='film'){
@@ -608,7 +610,7 @@ for(const [rs,y] of [[g.poly,.246],[implants,.091],[minus(outside,g.poly),.066]]
 for(const r of holes){
  const y=g.poly.some(p=>within(p,(r[0]+r[2])/2,(r[1]+r[3])/2))?.246:.091;
  dielectric([r],y,.94,'glassCut','#8daecb');
- film([r],y,.94-y,'#cedcf2',10,10.42);
+ film([r],y,.94-y,plug,10,10.42,Infinity,Infinity,'plug');
 }
 film(g.li1,.94,.1,wire,10.42,10.8);
 dielectric(minus([field],g.li1),.94,1.04,'liGap','#9fbcd9');
@@ -631,11 +633,11 @@ function connect(layer,step,lo,hi){
  g[layer].forEach((r,i)=>{
  let start=lo;
  
- box(step,r,start,hi-start,'#bfd2ec','y',(i%5)*.045)
+ box(step,r,start,hi-start,plug,'y',(i%5)*.045)
  })}
 
 connect('mcon',12,1.04,z.met1[0]);
-for(const r of g.met1)box(12,r,...z.met1,'#5fa9ff','x',.32);
+for(const r of g.met1)box(12,r,...z.met1,metal,'x',.32);
 function tag(name,x,y,h,color,from,to,lift=25){
  let el=document.createElement('div');el.className='tag';el.textContent=name;el.style.setProperty('--c',color);el.style.setProperty('--h',lift+'px');stage.append(el);tags.push({el,v:new T.Vector3(x-10,h,10-y),from,to,lift})
 }
@@ -648,12 +650,12 @@ tag('GATE OXIDE',10,10.58,.066,thin,4,5);
 tag('POLYSILICON',10,10,.246,'#ffcb7c',5,7);
 tag('PMOS  ·  p+',10.2,10.65,.1,'#ffb0c5',6.94,8.01,67);tag('NMOS  ·  n+',10.2,9.13,.1,'#8dccff',7.28,8.01,60);
 tag('NITRIDE',10,10,.94,'#dcf39f',8.28,9);
-tag('CONTACT',9.795,9.80,.94,'#dcf39f',9,10);
-tag('LOCAL INTERCONNECT',10.22,10.2,1.04,'#92ffe7',10.31,12);
+tag('CONTACT',9.795,9.80,.94,'#ff9364',9,10);
+tag('LOCAL INTERCONNECT',10.22,10.2,1.04,wire,10.31,12);
 for(const [name,k,a,b,c,d] of pins){
  const h=z[k][0]+z[k][1],color=({A:'#82ffe6',Y:'#ffcf90',VPWR:'#ffbc87',VGND:'#a6d6ff'})[name];
  const delay=name==='Y'?.40:name==='A'?0:.18;
- Object.assign(box(13,[a,b,c,d],h,.016,color,'y',delay),{port:name})
+ Object.assign(box(13,[a,b,c,d],h,.016,k==='met1'?metal:color,'y',delay),{port:name})
  if(name==='Y'&&!(b<10&&d>10))continue;
  tag(({A:'IN',Y:'OUT',VPWR:'VDD',VGND:'GND'})[name],(a+c)/2,(b+d)/2,h+.016,color,12.66+delay,15,name==='A'?80:name==='Y'?27:30)
 }
@@ -686,8 +688,8 @@ part(1.2,-.49,-6.55,2.8,1.86,2.64,'#415572',116.9,118.6);
 for(let j=0;j<4;j++){
  const start=118.3+j*.55,y=1.73+j*.45;
  part(1.2,y,-6.55,2.8,.45,2.64,'#a6c7ec',start,start+.5,'y',1,.17);
- part(1.2,y,-6.55,.22,.29,.22,'#eff5ff',start,start+.26);
- part(1.2,y+.29,-6.55,j===3?2.35:1.34,.16,j===3?2.22:1.12,j===3?'#f1b555':'#62b8ed',start+.25,start+.55)
+ part(1.2,y,-6.55,.22,.29,.22,plug,start,start+.26);
+ part(1.2,y+.29,-6.55,j===3?2.35:1.34,.16,j===3?2.22:1.12,j===3?'#f1b555':metal,start+.25,start+.55)
 }
 const round=new T.CylinderGeometry(.5,.5,1,64);
 part(1.2,3.53,-6.55,1.92,.16,1.92,'#b37740',120.5,120.9,'y',1,1,round);
@@ -727,8 +729,8 @@ function connectionStrip(sec){
   ctx.fillRect(w*.43,h*.74,w*.38*ramp(sec,116,118.5),h*.05);
   for(let j=0;j<4;j++){
    const yy=h*(.74-.044*j);
-   ctx.fillStyle='#9ed5ff';ctx.fillRect(w*.8,yy-.04*h,w*.012,.045*h*ramp(sec,118.3+.55*j,118.6+.55*j));
-   ctx.fillStyle=j===3?gold:'#6fbdf3';ctx.fillRect(w*.75,yy-.047*h,w*.115*ramp(sec,118.5+.55*j,118.85+.55*j),.02*h)
+   ctx.fillStyle=plug;ctx.fillRect(w*.8,yy-.04*h,w*.012,.045*h*ramp(sec,118.3+.55*j,118.6+.55*j));
+   ctx.fillStyle=j===3?gold:metal;ctx.fillRect(w*.75,yy-.047*h,w*.115*ramp(sec,118.5+.55*j,118.85+.55*j),.02*h)
   }
   const f=ramp(sec,121.3,123.25);
   if(f){ctx.fillStyle='#d4deee';ctx.beginPath();ctx.ellipse(w*.806,h*.56,h*.17*f,h*.17*f,0,Math.PI,2*Math.PI);ctx.fill()}
@@ -783,7 +785,7 @@ function overviewSolid(o,s){
  if(o.kind==='implant')return ramp(s,4,5);
  if(o.color===poly)return ramp(s,3,4);
  if(o.color===wire)return ramp(s,6,7);
- if(o.color==='#cedcf2')return ramp(s,5.66,6);
+ if(o.kind==='plug')return ramp(s,5.66,6);
  if(o.color===thin||o.kind==='isolation')return ramp(s,2,3);
  return ramp(s,1,2)
 }
@@ -886,11 +888,11 @@ function sectionView(u,half,sTime){
 
  const maskOn=objects.some(o=>o.kind==='resist'&&o.m.visible);
  
- const legend=masterTime(t)>=57.1&&masterTime(t)<60.85?[[oxide,'Isolation'],['#9070d4','N-well']]:sTime<5?(u<.01?[['#354c66','Silicon']]:u<1?[[oxide,'Silicon dioxide']]:u<2?[[oxide,'Oxide'],[resist,'Resist']]:maskOn?[[resist,'Resist'],['#9070d4','N-well']]:[[oxide,'Oxide'],['#9070d4','N-well']]):sTime>=5&&sTime<5.42?[['#8daecb','Insulator'],[poly,'Poly']]:sTime>=5.42&&sTime<6?[['#8daecb','Insulator'],['#cedcf2','Plug']]:(sTime>=6&&sTime<8.5||sTime>=23)?[['#8daecb','Insulator'],['#cedcf2','Plug'],[wire,'Wire']]:maskOn?[[resist,'Photoresist'],[poly,'Polysilicon']]:
+ const legend=masterTime(t)>=57.1&&masterTime(t)<60.85?[[oxide,'Isolation'],['#9070d4','N-well']]:sTime<5?(u<.01?[['#354c66','Silicon']]:u<1?[[oxide,'Silicon dioxide']]:u<2?[[oxide,'Oxide'],[resist,'Resist']]:maskOn?[[resist,'Resist'],['#9070d4','N-well']]:[[oxide,'Oxide'],['#9070d4','N-well']]):sTime>=5&&sTime<5.42?[['#8daecb','Insulator'],[poly,'Poly']]:sTime>=5.42&&sTime<8&&masterTime(t)<100?[['#8daecb','Insulator'],[plug,'Plug']]:(sTime>=6&&sTime<8.5||sTime>=23)?[['#8daecb','Insulator'],[plug,'Plug'],[wire,'Wire']]:maskOn?[[resist,'Photoresist'],[poly,'Polysilicon']]:
  sTime<=1?[['#354c66','Silicon']]:sTime<2?[[oxide,'Isolation'],['#9070d4','N-well']]:
  u<5?[[oxide,'STI'],[thin,'Gate oxide']]:u<7?[[thin,'Gate oxide'],[poly,'Poly']]:
  u<8?[['#f07595','p+'],['#409ff5','n+']]:
- [['#cedcf2','Plug'],[wire,'Local wire']];
+ [[plug,'Plug'],[wire,'Local wire']];
  const key=legend.map(item=>item[1]).join();
  if(slices.dataset.key!==key){
   slices.dataset.key=key;$('#legend').innerHTML=legend.map(([c,n])=>'<span><i style="--c:'+c+'"></i> '+n+'</span>').join('')
@@ -940,7 +942,7 @@ function sectionView(u,half,sTime){
    let bottom=(o.renderY??o.y)-surface,top=bottom+height;
    if(o.color===poly&&sec<93){bottom=Math.max(bottom,(small?3:5)/sy);top=Math.max(top,bottom)}
    if(o.kind==='implant'){bottom=-wellDepth*.23*height/.043/sy;top=0}
-   if(o.color==='#cedcf2'&&o.y===.091)bottom=0;
+   if(o.kind==='plug'&&o.y===.091)bottom=0;
    if(o.color===thin&&sec>=56&&sec<93)top=Math.max(top,Math.min(height/.018,1)*(small?3:5)/sy);
    ctx.fillStyle=o.color;
    ctx.fillRect(X(a),base-top*sy,(c-a)*pitch/(2*half)+.25,(top-bottom)*sy+.35)
@@ -1204,13 +1206,13 @@ function draw(){
  if(o.port)q=sec<100?0:o.port==='A'?ramp(sec,100.15,100.8):o.port==='Y'?ramp(sec,102.75,103.35):ramp(sTime,7.7,7.78);
  if(o.color===wire){
   const port=pins.find(([n,k,...r])=>k==='li1'&&r.every((v,j)=>Math.abs(v-o.r[j])<1e-5));
-  o.m.material.color.set(!port?'#708da9':port[0]==='A'?mint:gold);
+  o.m.material.color.set(!port?wire:port[0]==='A'?mint:gold);
   q=port&&port[0]==='Y'?ramp(sec,102.7,103.5):ramp(sec,100,100.7)
  }
- if(o.color==='#cedcf2'&&o.r){
+ if(o.kind==='plug'&&o.r){
   const gate=o.y>.2;
   const light=gate?ramp(sec,100,100.7):o.r[0]>10?ramp(sec,102.7,103.5):0;
-  o.m.material.color.set('#cedcf2').lerp(new T.Color(gate?mint:gold),light);
+  o.m.material.color.set(plug).lerp(new T.Color(gate?mint:gold),light);
  }
  if(o.kind==='well')q*=1-iso.etch;
  if(o.kind==='mesa')q=iso.etch;
@@ -1294,7 +1296,7 @@ function draw(){
   if(el.textContent==='TRENCH OXIDE'&&!(sec>=59&&sec<60.95))continue;
  if(el.textContent==='TRENCH OXIDE'){}else if(overview||sTime>=8&&sTime<9||returning){
   if(sTime>=5&&sTime<5.66||sTime>=7&&sTime<7.78)continue;
-  const show=overview?[[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8]].findIndex(([a,b])=>sTime>=a&&sTime<b):returning&&back>.85?6:-1;
+  const show=sec>=96&&sec<100&&sTime>=5.66?4:overview?[[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8]].findIndex(([a,b])=>sTime>=a&&sTime<b):returning&&back>.85?6:-1;
   if(show<0||![['N-WELL'],['GATE OXIDE'],['POLYSILICON'],['PMOS  ·  p+','NMOS  ·  n+'],['CONTACT'],['LOCAL INTERCONNECT'],['IN','OUT','VDD','GND']][show].includes(el.textContent))continue;
  }else if(sTime>=22&&sTime<23&&el.textContent==='POLYSILICON'){}else if(u<from+.43||u>=to||sTime>=13&&sTime<19)continue;
  const p=v.clone().project(cam),x=(p.x+1)*W/2,y=(1-p.y)*H/2-lift*Math.min(1,H/365);
