@@ -655,7 +655,7 @@ tag('LOCAL INTERCONNECT',10.22,10.2,1.04,wire,10.31,12);
 for(const [name,k,a,b,c,d] of pins){
  const h=z[k][0]+z[k][1],color=({A:'#82ffe6',Y:'#ffcf90',VPWR:'#ffbc87',VGND:'#a6d6ff'})[name];
  const delay=name==='Y'?.40:name==='A'?0:.18;
- Object.assign(box(13,[a,b,c,d],h,.016,k==='met1'?metal:color,'y',delay),{port:name})
+ Object.assign(box(13,[a,b,c,d],h,.016,k==='met1'?metal:wire,'y',delay),{port:name})
  if(name==='Y'&&!(b<10&&d>10))continue;
  tag(({A:'IN',Y:'OUT',VPWR:'VDD',VGND:'GND'})[name],(a+c)/2,(b+d)/2,h+.016,color,12.66+delay,15,name==='A'?80:name==='Y'?27:30)
 }
@@ -674,16 +674,16 @@ function part(x,y,z,w,h,d,color,start,end,axis='y',dir=1,alpha=1,shape=cube){
  });
  return mesh
 }
-for(const [x,z0,sign,col] of [[-.205,.20,-1,mint],[.245,0,1,gold]]){
- part(x,1.04,z0,.17,.33,.17,col,109,110.35);
+for(const [x,z0,sign] of [[-.205,.20,-1],[.245,0,1]]){
+ part(x,1.04,z0,.17,.33,.17,plug,109,110.35);
  const tip=sign*1.2;
- part((x+tip)/2,1.37,z0,Math.abs(tip-x)+.20,.36,.22,col,110.35,112,'x',sign)
+ part((x+tip)/2,1.37,z0,Math.abs(tip-x)+.20,.36,.22,wire,110.35,112,'x',sign)
 }
 part(0,-.95,-3.15,4.6,.46,10.2,'#263a56',112.65,115);
-part(1.2,1.37,-1.58,.22,.36,3.18,gold,113,115.3,'z',-1);
+part(1.2,1.37,-1.58,.22,.36,3.18,wire,113,115.3,'z',-1);
 part(1.2,-.49,-3.92,1.68,2.22,1.62,'#34667c',114.6,116);
 for(let j=0;j<5;j++)part(.61+.29*j,1.73,-3.92,.14,.035,1.1,'#79c8cd',115.3,116.1);
-part(1.2,1.37,-5.63,.25,.36,1.96,gold,116.5,118.5,'z',-1);
+part(1.2,1.37,-5.63,.25,.36,1.96,wire,116.5,118.5,'z',-1);
 part(1.2,-.49,-6.55,2.8,1.86,2.64,'#415572',116.9,118.6);
 for(let j=0;j<4;j++){
  const start=118.3+j*.55,y=1.73+j*.45;
@@ -725,7 +725,7 @@ function connectionStrip(sec){
   ctx.fillStyle='#425774';ctx.fillRect(w*.06,h*.83,w*.88,h*.14);
   ctx.fillStyle='#386e84';ctx.fillRect(x-w*.05,h*.59,w*.1,h*.24);
   ctx.fillStyle='#e1ffff';ctx.fillText('I/O',x,h*.71);
-  ctx.fillStyle=gold;ctx.fillRect(w*.10,h*.74,w*.23,h*.05);
+  ctx.fillStyle=wire;ctx.fillRect(w*.10,h*.74,w*.23,h*.05);
   ctx.fillRect(w*.43,h*.74,w*.38*ramp(sec,116,118.5),h*.05);
   for(let j=0;j<4;j++){
    const yy=h*(.74-.044*j);
@@ -1206,13 +1206,8 @@ function draw(){
  if(o.port)q=sec<100?0:o.port==='A'?ramp(sec,100.15,100.8):o.port==='Y'?ramp(sec,102.75,103.35):ramp(sTime,7.7,7.78);
  if(o.color===wire){
   const port=pins.find(([n,k,...r])=>k==='li1'&&r.every((v,j)=>Math.abs(v-o.r[j])<1e-5));
-  o.m.material.color.set(!port?wire:port[0]==='A'?mint:gold);
+  // Signal colors belong to labels and the schematic. Keep physical materials fixed.
   q=port&&port[0]==='Y'?ramp(sec,102.7,103.5):ramp(sec,100,100.7)
- }
- if(o.kind==='plug'&&o.r){
-  const gate=o.y>.2;
-  const light=gate?ramp(sec,100,100.7):o.r[0]>10?ramp(sec,102.7,103.5):0;
-  o.m.material.color.set(plug).lerp(new T.Color(gate?mint:gold),light);
  }
  if(o.kind==='well')q*=1-iso.etch;
  if(o.kind==='mesa')q=iso.etch;
