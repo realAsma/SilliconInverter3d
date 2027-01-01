@@ -1,10 +1,7 @@
 # SilliconInverter3d
 
-Watch a CMOS inverter take shape in 3D, from silicon to a packaged chip.
+**[Watch the interactive 3D replay](https://realasma.github.io/SilliconInverter3d/)** · 1 min 52 sec · Narrated
 
-1. Choose **Code → Download ZIP** and unzip the folder.
-2. Open **index.html** in your browser and click **Play**.
-
-The narrated replay runs for 1 minute 52 seconds and works offline.
+Follow a CMOS inverter from bare silicon to a packaged chip. Click **Play** to start.
 
 [MIT License](https://opensource.org/license/mit) · Full license and third-party notices are included in [index.html](index.html).
